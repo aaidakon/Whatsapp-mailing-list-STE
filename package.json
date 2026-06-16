@@ -1,0 +1,15 @@
+{
+  "name": "whatsapp-mailing-sender",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WhatsApp Web bridge for live mode",
+  "main": "send.js",
+  "scripts": {
+    "send": "node send.js",
+    "setup-chrome": "npx puppeteer browsers install chrome"
+  },
+  "dependencies": {
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "^1.26.0"
+  }
+}
